@@ -1,0 +1,14 @@
+/* Menu item */
+"menu.reset_learning" = "Reset Emoji Learning Data";
+
+/* Alert: title */
+"alert.reset.title" = "Reset Learning Data";
+
+/* Alert: message */
+"alert.reset.message" = "This will delete all emoji usage frequency data. This action cannot be undone.";
+
+/* Alert: confirm button */
+"alert.reset.confirm" = "Reset";
+
+/* Alert: cancel button */
+"alert.reset.cancel" = "Cancel";

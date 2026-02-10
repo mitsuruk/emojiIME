@@ -1,0 +1,14 @@
+/* Menu item */
+"menu.reset_learning" = "絵文字の学習をリセット";
+
+/* Alert: title */
+"alert.reset.title" = "学習データをリセット";
+
+/* Alert: message */
+"alert.reset.message" = "絵文字の使用頻度データをすべて削除します。この操作は取り消せません。";
+
+/* Alert: confirm button */
+"alert.reset.confirm" = "リセット";
+
+/* Alert: cancel button */
+"alert.reset.cancel" = "キャンセル";

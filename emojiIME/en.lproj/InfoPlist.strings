@@ -1,0 +1,5 @@
+/* App display name (shown as menu header) */
+"CFBundleName" = "emojiIME";
+
+/* Input source name displayed in System Settings */
+"com.mitsuruk.inputmethod.emojiIME.Emoji" = "emojiIME";

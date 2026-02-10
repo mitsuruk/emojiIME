@@ -1,0 +1,21 @@
+# === 元データ（build_db.sh で自動取得） ===
+data/cldr-json/
+data/emoji-test.txt
+
+# === 生成物（build_db.sh で再生成可能） ===
+data/keyword.txt
+
+# === ビルド成果物 ===
+build/
+DerivedData/
+
+# === コンパイル済みツール ===
+tools/tis_register
+
+# === Xcode ===
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# === macOS ===
+.DS_Store

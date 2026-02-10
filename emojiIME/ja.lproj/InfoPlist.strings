@@ -1,0 +1,5 @@
+/* App display name (shown as menu header) */
+"CFBundleName" = "絵文字変換";
+
+/* Input source name displayed in System Settings */
+"com.mitsuruk.inputmethod.emojiIME.Emoji" = "絵文字変換";
