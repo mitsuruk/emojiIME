@@ -354,7 +354,7 @@ emojiIME/
 ### 手動実行
 
 ```bash
-cd /Users/mitsuruk/devs/Xcode/emojiIME
+cd emojiIME
 
 python3 tools/build_emoji_db.py \
     --emoji-test  data/emoji-test.txt \

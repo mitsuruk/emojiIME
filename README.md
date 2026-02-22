@@ -1,5 +1,7 @@
 # emojiIME
 
+[![CI](https://github.com/mitsuruk/emojiIME/actions/workflows/ci.yml/badge.svg)](https://github.com/mitsuruk/emojiIME/actions/workflows/ci.yml)
+
 macOS 用の絵文字入力専用メソッド（IME）。
 InputMethodKit フレームワークを使用し、キーワード入力で絵文字を検索・入力する。IME 切り替えで絵文字入力モードに移行する設計。
 
@@ -102,7 +104,7 @@ swift tools/generate_icon.swift emojiIME/emoji_icon.tiff
 ### 手動ビルド
 
 ```bash
-cd /Users/mitsuruk/devs/Xcode/emojiIME
+cd emojiIME
 xcodebuild -project emojiIME.xcodeproj -scheme emojiIME -configuration Debug build
 ```
 
